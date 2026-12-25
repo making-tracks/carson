@@ -3,6 +3,13 @@ A self-hosted environmental monitoring system for Pimoroni Enviro using a Raspbe
 
 # Carson | Meadow Institute
 
+## Documentation
+
+- [System architecture](docs/architecture.md)
+- [Installation guide](docs/installation.md)
+- [Troubleshooting guide](docs/troubleshooting.md)
+- [My learning log](LEARNING_LOG.md)
+
 ## About Carson
 
 Carson is a self-hosted environmental monitoring project
