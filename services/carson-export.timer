@@ -1,0 +1,10 @@
+[Unit]
+Description=Schedule Carson CSV exports
+
+[Timer]
+OnStartupSec=1min
+OnUnitActiveSec=5min
+Unit=carson-export.service
+
+[Install]
+WantedBy=timers.target
