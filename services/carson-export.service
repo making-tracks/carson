@@ -1,0 +1,7 @@
+[Unit]
+Description=Carson CSV exporter
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/carson
+ExecStart=/usr/bin/python3 carson_export.py
