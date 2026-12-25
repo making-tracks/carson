@@ -1,0 +1,13 @@
+# Replace SERVER_LAN_IP with the server's local IPv4 address.
+
+[Unit]
+Description=Carson live environmental dashboard
+
+[Service]
+WorkingDirectory=%h/carson
+ExecStart=%h/carson/.venv/bin/python -m streamlit run carson_dashboard_live.py --server.address SERVER_LAN_IP --server.port 8501 --server.headless true
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
