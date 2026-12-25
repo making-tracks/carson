@@ -1,0 +1,14 @@
+# Example service for a project installed in ~/carson.
+# Replace SERVER_LAN_IP with the server's local IPv4 address.
+
+[Unit]
+Description=Carson environmental data receiver
+
+[Service]
+WorkingDirectory=%h/carson
+ExecStart=/usr/bin/python3 -u carson_receiver.py SERVER_LAN_IP
+Restart=on-failure
+RestartSec=10
+
+[Install]
+WantedBy=default.target
