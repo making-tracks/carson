@@ -428,3 +428,17 @@ I find that rather extraordinary.
 Christmas Day, 2026  
 Lisa Alston  
 Meadow Institute
+
+## New Year's Day, 2027 | What counts as a missing reading?
+
+This morning I opened a file containing 751 observations and found no missing values. Then it struck me that if Carson had missed a reading altogether, there would be no row in which to find an empty cell.
+
+The first few intervals looked decidedly odd. Then I remembered pressing the button on Christmas Eve to see whether she was working. I had become part of the experiment.
+
+I kept those first four readings in the original file and left them out of the timing analysis. That gave me 747 routine observations and 746 gaps between them, exactly the number I expected over that period.
+
+My knowledge of R came in handy, although I did keep putting things in the wrong order. My first Python dictionary earned its keep when I discovered that rounding everything to two decimal places made the standard deviation of the noise readings appear to be zero.
+
+[My first two studies and the Python programmes](studies/README.md)
+
+Next I want to find out how closely Carson's temperature readings agree with an independent thermometer.
