@@ -76,12 +76,16 @@ me understand how the system works.
 - Battery life and power optimisation
 - Outdoor deployment
 - Integration with a wider environmental monitoring system
+
 ## Project status
 
 - [x] Wireless data collection
 - [x] Raspberry Pi receiver
 - [x] Automatic CSV export
 - [x] Interactive dashboard
+- [x] Data quality and descriptive statistics
+- [x] Recording interval analysis script
+- [ ] Independent temperature comparison
 - [ ] Sensor calibration
 - [ ] Power optimisation
 - [ ] Outdoor deployment
